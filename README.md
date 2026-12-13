@@ -1,5 +1,7 @@
 # Agendamento para Barbearia
 
+![Tela da barbearia](barbearia.png)
+
 Aplicativo para organizar os horários e facilitar o agendamento de atendimentos em barbearias.
 
 ## Descrição
